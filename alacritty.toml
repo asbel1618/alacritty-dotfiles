@@ -1,0 +1,42 @@
+[general]
+import = [ "/home/asbel/.xdg/config/alacritty/themes/kanagawa_dragon.toml" ]
+live_config_reload = true
+ipc_socket = true
+
+[font]
+builtin_box_drawing = false
+offset = { x = 0, y = 0 }
+size = 16.0
+normal = { family = "Monaspace Xenon Var", style = "Regular" }
+bold = { family = "Monaspace Xenon Var", style = "ExtraBold" }
+italic = { family = "Monaspace Xenon Var", style = "SemiWide Extralight Italic" }
+bold_italic = { family = "Monaspace Xenon Var", style = "Extrabold Italic" }
+
+[keyboard]
+bindings = [
+    # { <key>, <mods>, <mode>, <command> | <chars> | <action> }
+    { key = "Tab", mods = "Shift", action = "ToggleViMode" },
+    { key = "F", mods = "Shift | Control", action = "ReceiveChar" },
+    { key = "B", mods = "Shift | Control", action = "ReceiveChar" },
+    { key = "0", mods = "Shift | Control", action = "ReceiveChar" },
+    { key = "M", mods = "Shift | Control", chars = "\u001b[109;6u" },
+    { key = "Space", mods = "Shift | Control", action = "ReceiveChar" },
+]
+
+[env]
+MyCFLAGS = "-march=native -O3 -flto"
+MyCXXFLAGS = "-march=native -O3 -flto"
+MyLDFLAGS = "-fuse-ld=mold"
+MyCC = "/usr/bin/clang"
+MyCXX = "/usr/bin/clang"
+MyRUSTFLAGS = "IDK"
+
+
+[window]
+decorations = "None"
+[scrolling]
+history = 100000
+[debug]
+log_level = "off"
+# startup_mode = "Windowed" | "Maximized" | "Fullscreen" | "SimpleFullscreen"
+# level = "Normal" | "AlwaysOnTop"
